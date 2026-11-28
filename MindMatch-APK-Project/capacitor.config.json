@@ -1,0 +1,7 @@
+{
+  "appId": "com.mindmatch.game",
+  "appName": "MindMatch",
+  "webDir": "www",
+  "backgroundColor": "#f7f4fc",
+  "android": { "allowMixedContent": false }
+}
